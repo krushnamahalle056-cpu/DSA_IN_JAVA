@@ -5,10 +5,10 @@ public class FunctionCallingItself {
       print(6);
     }
 
-//    public static void vishal(){
-//        System.out.println("Shreya");
-//        vishal();      // It shows function call Itself
-//    }
+    public static void vishal(){
+        System.out.println("Shreya");
+        vishal();      // It shows function call Itself
+    }
 
     public static void print(int n){
         if(n==0) return;
