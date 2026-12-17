@@ -29,6 +29,7 @@ public class PrintNToN {
     static void printNtoN(int n) {
         if (n == 0) return;
         System.out.print(n + " ");
+
         printNtoN(n-1);
         System.out.print(n + " ");
         System.out.println();
