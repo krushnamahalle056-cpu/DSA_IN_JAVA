@@ -23,12 +23,11 @@ public class Reverse {
        int n = 2486;
 //       int r = 0;
 //       while(n!=0){
-//           r *= 10;
-//           r += (n%10);
+//           r = n*10 + (n%10);
 //           n /= 10;
 //       }
 //       System.out.println(r);
-       // reverse(n, 0);  ---> for void data type
+//        reverse(n, 0); // ---> for void data type
         System.out.println(reverse(n, 0));  // ---> for int data type
     }
 }
