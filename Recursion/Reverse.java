@@ -12,12 +12,9 @@ public class Reverse {
 
     // Using the int return typer reverse num
 
-    static void  reverse(int n, int r) {
-        if (n == 0 ) {
-            System.out.println(r);
-            return;
-        };
-        reverse(n / 10, r * 10 + n%10);
+    static int reverse(int n, int r) {
+        if (n == 0 ) return r;
+        return reverse(n / 10, r * 10 + n%10);
     }
 
 
@@ -31,6 +28,7 @@ public class Reverse {
 //           n /= 10;
 //       }
 //       System.out.println(r);
-        reverse(n, 0);
+       // reverse(n, 0);  ---> for void data type
+        System.out.println(reverse(n, 0));  // ---> for int data type
     }
 }
