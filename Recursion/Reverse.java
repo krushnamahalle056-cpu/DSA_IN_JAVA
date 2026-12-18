@@ -10,6 +10,15 @@ public class Reverse {
 //        reverse(n / 10, r * 10 + n%10);
 //    }
 
+    // Using the int return typer reverse num
+
+    static void  reverse(int n, int r) {
+        if (n == 0 ) {
+            System.out.println(r);
+            return;
+        };
+        reverse(n / 10, r * 10 + n%10);
+    }
 
 
 
