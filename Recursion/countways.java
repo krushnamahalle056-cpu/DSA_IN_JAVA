@@ -5,14 +5,16 @@ import java.util.Scanner;
 public class countways {
     static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
-        System.out.println("enter a number");
+        System.out.print("enter a number : ");
         int n=sc.nextInt();
-        countWays(n);
+        System.out.println(countWays(n));
 
     }
     static int countWays(int n){
-        if(n==1) return 1;
-        if(n==2) return 2;
+//        if(n==0) return 0;
+//        if(n==1) return 1;
+//        if(n==2) return 2;
+        if(n<=2) return n;
         return countWays(n-1)+countWays(n-2);
     }
 }
