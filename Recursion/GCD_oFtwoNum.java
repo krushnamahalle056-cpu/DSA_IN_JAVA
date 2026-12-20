@@ -11,6 +11,9 @@ public class GCD_oFtwoNum {
         System.out.println("Enter a number: ");
         int b = sc.nextInt();
         int k = 0;
-
+        for(int i = 1; i <= Math.min(a,b); i++){
+            if(a % i == 0 && b %i == 0)  k = i;
+        }
+        System.out.println(k);
     }
 }
