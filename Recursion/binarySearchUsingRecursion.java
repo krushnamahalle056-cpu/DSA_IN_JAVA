@@ -1,0 +1,17 @@
+package Recursion;
+
+public class binarySearchUsingRecursion {
+    static void main(String[] args) {
+        int[] arr= {3,4,6,22,44,55,66,77,78};
+        int target=77;
+        System.out.println(helper(arr , target, 0, arr.length-1));
+    }
+
+    static int helper(int[] arr, int target, int s , int end){
+        if(s>end) return -1;
+        int mid =  s + (end-s)/2;
+        if(arr[mid] == target) return arr[mid];
+        if(arr[mid] > target) return helper(arr, target,s, mid-1);
+        else return helper(arr, target,mid+1,end);
+    }
+}

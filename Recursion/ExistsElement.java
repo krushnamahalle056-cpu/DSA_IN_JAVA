@@ -18,8 +18,8 @@ public class ExistsElement {
 //            index++;
 //        }
         // By using recurtion
+        if(index==arr.length) return false;
         if(arr[index] == ele) return true;
-        if(index>=arr.length-1) return false;
         return exists(arr,ele,index+1);
     }
 }
