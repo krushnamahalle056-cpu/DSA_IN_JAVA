@@ -29,7 +29,7 @@ public class binarySearchUsingRecursion {
         if(s>end) return -1;
         int mid =  s + (end-s)/2;
         if(arr[mid] == target) {
-            if(arr[mid-1] != target) return mid;
+            if(mid == 0 || arr[mid-1] != target) return mid;
             else return helper(arr, target,s, mid-1);
         }
         if(arr[mid] > target) return helper(arr, target,s, mid-1);
